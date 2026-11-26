@@ -20,10 +20,13 @@
 - Keep public research documentation separate from private terminology, manuscripts, credentials, databases and restricted datasets.
 - Use isolated synthetic fixtures for tests; production library starts empty.
 - Preserve concept identity, original expressions, verification provenance, and staged/transactional write boundaries in future designs.
-- Do not scaffold the application while the research and scope-refinement stage is active.
+- Research/design gate now approved; do not scaffold before implementation plan approval and applicable G1/G2 gates.
 
 ## Continuous decision and implementation method
 - Owner directive: for substantial decisions and new modules, use relevant Superpowers skills and Six-Cycle Iterative Refinement as described in docs/decisions/ENGINEERING-DECISION-WORKFLOW.md. Apply proportionately; do not restart broad research for minor fixes.
 - Distinguish design approval, Writing Plans/implementation scope approval, actual dependency/runtime qualification, real-data readiness and merge approval. Never infer a passed gate from a proposed choice or a synthetic probe.
-- Read docs/decisions/MASTER-DESIGN-APPROVAL.md and the latest Master Design candidate/approved revision before planning. Until explicit owner approval, do not scaffold or install product dependencies. After approval use writing-plans, and stage-specific actual tests and verification. Preserve the original reports and branch history.
+- Read docs/decisions/MASTER-DESIGN-APPROVAL.md and the latest Master Design candidate/approved revision before planning. Design v1.0 is approved; plans require owner review and applicable G1/G2 before scaffolding or installing product dependencies. Use stage-specific actual tests and verification. Preserve the original reports and branch history.
 - No automatic merge, real-data upload, private manuscript transmission or project-wide license selection. Document any unavailable skill, reviewer or verification environment; do not fabricate evidence.
+
+## Approved design and current execution boundary
+- Read docs/architecture/MASTER-DESIGN-BASELINE-v1.0.md and docs/superpowers/plans/README.md. Approval of rc2 recorded at immutable 88fa4acfd2a12ef4daae925c97fdddf8a8d4faae. Plans pending execution approval; S0 selected dependency preflight first, disposable AI Studio probe next, S1 conditional. No merge or private data.

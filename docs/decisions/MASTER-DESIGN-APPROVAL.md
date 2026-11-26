@@ -1,5 +1,5 @@
 # Owner approval brief — Master Design v1.0-rc2
-Status: PENDING OWNER APPROVAL. This brief is a decision aid, not an approval record. Authoritative candidate: [Master Design Baseline v1.0-rc2](../architecture/MASTER-DESIGN-BASELINE-v1.0-rc2.md). [Review](../evaluation/MASTER-DESIGN-SIX-CYCLE-REVIEW.md).
+Status: APPROVED by owner on 2026-11-26; original brief preserved below. Approved candidate: [Master Design Baseline v1.0-rc2](../architecture/MASTER-DESIGN-BASELINE-v1.0-rc2.md). [Review](../evaluation/MASTER-DESIGN-SIX-CYCLE-REVIEW.md).
 
 ## Decisions requested as one coherent package
 | ID | Decision proposed | Why |
@@ -17,3 +17,8 @@ Status: PENDING OWNER APPROVAL. This brief is a decision aid, not an approval re
 Alternatives and tradeoffs: baseline §11; provisional technical decisions: §§2,5,12; scope and gates §§12–13; deferred features and rejected approaches preserved from brainstorming v0.2. No project-wide license selected. Product name remains provisional. No claim that AI Studio runtime, scientific accuracy or product storage has passed.
 
 Approval wording: "Master Design Baseline v1.0-rc2 is approved. Proceed with Superpowers Writing Plans for S0 and the first S1 slice, preserving all gates." This authorizes planning, not merge or real-data use. Record the exact approved commit in the subsequent approved v1.0 revision; do not mark this document approved before explicit owner response.
+
+## Recorded decision
+Exact approved commit: [88fa4acfd2a12ef4daae925c97fdddf8a8d4faae](https://github.com/Centaurioun/Scientific-Lexicon-Lab/commit/88fa4acfd2a12ef4daae925c97fdddf8a8d4faae).
+Owner statement: “Master Design Baseline v1.0-rc2 tasarımını bütün kararları ve doğrulama koşullarıyla onaylıyorum. v1.0 olarak kesinleştir ve Superpowers Writing Plans aşamasına geç.”
+A01–A09 accepted as a package. Approved release: [v1.0](../architecture/MASTER-DESIGN-BASELINE-v1.0.md). This authorizes writing plans, not execution, passing G1–G6, real-data import or merge. No project license chosen. See [plan index](../superpowers/plans/README.md).

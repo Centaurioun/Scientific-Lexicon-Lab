@@ -40,3 +40,12 @@ No implementation authorization; preserve main and review branch.
 - [Six-cycle final review and builder check](evaluation/MASTER-DESIGN-SIX-CYCLE-REVIEW.md)
 - [Continuous engineering decision workflow](decisions/ENGINEERING-DECISION-WORKFLOW.md)
 Owner approval pending. The older S0/S1 proposal is an outline; rc2 §§12–15 govern scope and gates. Writing Plans follows explicit design approval.
+
+## Approved v1.0 and implementation planning
+- [Master Design v1.0](architecture/MASTER-DESIGN-BASELINE-v1.0.md) — approved design, supersedes candidate status.
+- [Owner approval record](decisions/MASTER-DESIGN-APPROVAL.md)
+- [Four Superpowers plans](superpowers/plans/README.md)
+- [Shared S1 contracts](specifications/S1-IMPLEMENTATION-CONTRACTS-v0.1.md)
+- [Plan review](evaluation/S1-WRITING-PLANS-REVIEW.md)
+- [S0 execution handoff](implementation-plans/AI-STUDIO-S0-EXECUTION-HANDOFF.md)
+Plan execution pending owner review; S0 G1/G2 before S1. Earlier candidates and outline retained as history.
