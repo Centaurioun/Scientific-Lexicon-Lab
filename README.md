@@ -19,7 +19,7 @@ This repository is currently documentation-first. **Application implementation h
 
 ## Research and architecture workflow
 
-The project owner will supply the existing brainstorming baseline and ecosystem research report separately. Preserve those source documents; do not reconstruct or finalize them. Record research evidence and provenance, distinguish approved requirements from proposals and experiments, and document decisions before implementation planning.
+The original brainstorming baselines and ecosystem research report are preserved in this repository. Start with the [documentation index](docs/README.md) and [current-state handoff](docs/handoffs/CURRENT-STATE.md). The [component adoption matrix](docs/research/COMPONENT-ADOPTION-MATRIX.md) and [external reference register](references/README.md) record proposed candidates; the next task is [deep source inspection](docs/research/DEEP-INSPECTION-PLAN.md). Record research evidence and provenance, distinguish approved requirements from proposals and experiments, and document decisions before implementation planning.
 
 Third-party candidates must be evaluated and recorded using `ADOPT`, `ADAPT`, `REFERENCE`, `BUILD`, `REJECT`, or `HOLD`, with source version, licensing, attribution, intended use, modifications, dependencies, rationale, verification evidence, and maintenance risks. Do not clone, vendor, copy, install, or integrate external components as part of this initial workspace.
 

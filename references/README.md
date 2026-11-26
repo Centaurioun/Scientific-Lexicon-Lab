@@ -1,3 +1,14 @@
-# References
+# Reference registry
+- [Software and repository index](repositories/INDEX.md)
+- [Terminology management](repositories/terminology-management.md)
+- [Extraction and biomedical NLP](repositories/extraction-and-biomedical-nlp.md)
+- [Data preparation](repositories/data-preparation.md)
+- [Community evidence](repositories/community-evidence.md)
+- [Terminology and bilingual resources](datasets/terminology-and-bilingual-resources.md)
+- [Academic language and alignment](datasets/academic-language-and-alignment.md)
+- [Evaluation resources](datasets/evaluation-resources.md)
+- [Interchange and QA standards/tools](standards/interchange-and-quality-tools.md)
+- [Algorithm index](algorithms/INDEX.md)
+- [License qualification policy](licenses/QUALIFICATION-POLICY.md)
 
-Record evaluated external repositories, algorithms, datasets, standards, and licenses in the corresponding directories. Each evaluation should use `ADOPT`, `ADAPT`, `REFERENCE`, `BUILD`, `REJECT`, or `HOLD` and record source URL and exact version, license and attribution, intended use, selected components, dependencies and modifications, rationale, verification evidence, and maintenance risks. Do not copy or install materials during evaluation without an approved adoption decision.
+Discovery-level records only. Evaluate with ADOPT / ADAPT / REFERENCE / BUILD / REJECT / HOLD; record exact revision, paths, license, attribution, dependencies, intended use, modifications, rationale, verification and maintenance risks. No third-party code or data is copied here.
