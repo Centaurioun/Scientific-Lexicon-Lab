@@ -1,0 +1,12 @@
+import winkNLP from 'wink-nlp';
+import model from 'wink-eng-lite-web-model';
+const nlp=winkNLP(model);
+const its=nlp.its;
+const text='🧪 TNF-α binds NF-κB in CD4+ cells. Loss of heterozygosity.';
+const doc=nlp.readDoc(text);
+const values=doc.tokens().out(its.value), spaces=doc.tokens().out(its.precedingSpaces);
+let offset=0;
+const tokens=values.map((value,i)=>{offset+=spaces[i].length;const start=offset,end=start+value.length,ok=text.slice(start,end)===value;offset=end;return {value,pos:doc.tokens().itemAt(i).out(its.pos),start,end,sourceMatches:ok};});
+const result={node:'browser',tokens,sentences:doc.sentences().out(),exactSpans:tokens.every((x)=>x.sourceMatches)};
+document.querySelector('#result').textContent=JSON.stringify(result,null,2);
+console.log('WINK_BROWSER_RESULT',result);

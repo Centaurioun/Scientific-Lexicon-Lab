@@ -26,3 +26,14 @@ For each proposed component, inspect the upstream pinned tree and tests, record 
 3. Fork an existing platform only if fit, maintenance and scope outweigh integration costs.
 
 Option 1 remains the working proposal, not final approval. TermKit pre-alpha and legacy stacks require qualification first. No selected source files or exact upstream revisions have been established yet.
+
+## P0 runtime qualification update — 2026-11-26
+
+The preceding matrix is the discovery-stage snapshot. Runtime findings now appear in [P0 qualification comparison](../evaluation/P0-QUALIFICATION-COMPARISON.md) and [full qualification report](../evaluation/P0-CODEX-QUALIFICATION-REPORT.md); these remain proposals, not owner-approved adoption decisions.
+
+| Capability | Runtime evidence | Provisional recommendation after spike |
+|---|---|---|
+| Literal matching | R20 `ahocorasick@1.0.2` passed 13 synthetic parity fixtures and matched the oracle in the measured dictionary sizes. R21 `@jimtkelly/aho-corasick@1.0.1` cannot load from its published tarball because its declared `index.js` is absent. | R20 **ADOPT candidate** behind project-owned boundary rules. R21 exact artifact **HOLD** pending correctly packaged release and retest. |
+| English NLP | Wink engine/model ran offline in Node and a browser bundle; all synthetic token spans reconstructed. Six annotated synthetic terms were recalled, with 23 candidate spans and 0.261 precision. | Wink **ADAPT candidate** for English token/POS features only. No production ATE, Turkish coverage, or verified term output. |
+| Browser storage | Native IndexedDB and Dexie transaction/rollback, replay, conflict, stale revision, verified-field guard, restore, blocked upgrade and reload checks passed using synthetic records in Brave. Persistent-storage grant returned false. | Native IndexedDB and Dexie **ADOPT candidates**, pending actual schema, simultaneous tabs, migration, quota/denial and deployed-origin qualification. |
+| Google AI Studio | Official docs describe GitHub import/sync, ZIP export and npm/Node runtime; runtime/account not opened. | **HOLD** runtime compatibility conclusion; keep export-then-engineer path and perform an owner-authorized empty-project probe later. |

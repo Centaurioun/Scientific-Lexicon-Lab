@@ -13,6 +13,16 @@ Next task: source-code level qualification of P0 candidates. Do not implement or
 
 No product code, production database, private corpus, credentials, third-party code or datasets are part of this documentation stage. Earlier Codex report noted a malformed local injected Git configuration that prevented completing its ignore check; GitHub remote verification does not resolve that local issue. No local filesystem operations are performed by this documentation change.
 
+## P0 runtime qualification completed — 2026-11-26
+
+The earlier “Next” task and reference-only statement below are historical and superseded by the P0 qualification branch. Read [full runtime report](../evaluation/P0-CODEX-QUALIFICATION-REPORT.md) and [candidate comparison](../evaluation/P0-QUALIFICATION-COMPARISON.md).
+
+- R20 `ahocorasick@1.0.2` passed expanded synthetic exact-match parity and a 10–100,000 key benchmark. R21 `@jimtkelly/aho-corasick@1.0.1` fails Node loading because its tarball omits its declared `index.js` entry.
+- Wink engine/model ran in Node and a real Brave browser bundle. It reconstructed source spans for a small annotated English fixture and generated unknown candidates with an empty dictionary; low precision and tiny sample limit the evidence.
+- Native IndexedDB and Dexie browser transaction probes passed synthetic commit/abort, stale write, batch replay/conflict, verified-value protection, JSON restore (including second origin), blocked upgrade and reload checks. The persistence request returned false; quota exhaustion, browser restart, true concurrent tabs and realistic domain migrations remain open.
+- Official Google AI Studio docs support import/sync, ZIP export and Node/npm runtime; actual account/runtime behavior and browser persistence were not tested.
+- All results are qualification evidence only. No application implementation, source vendoring, production data or final architecture decision was made. The qualification branch is unmerged; owner review and approval are the next project decision.
+
 ## Static qualification update — 2026-11-26
 All 43 registry entries now have individual dossiers in references/repositories/dossiers. 21 pinned source/data-document, 13 README-only, 9 documentation-level. Read [qualification status](../research/QUALIFICATION-STATUS.md), [selection v0.2](../research/COMPONENT-SELECTION-v0.2.md), [phrasebank data acquisition](../research/PHRASEBANK-SOURCE-ACQUISITION.md) and [integration blueprint](../architecture/COMPONENT-INTEGRATION-BLUEPRINT-v0.1.md). Next: P0 targeted synthetic qualification spikes and schema crosswalk, then gap analysis and final design approval. No tests or external code/data acquisition performed. Earlier 'next task' above is historical; this update supersedes it.
 

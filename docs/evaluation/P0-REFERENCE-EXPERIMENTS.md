@@ -52,3 +52,7 @@ SQLite reference tests relational FK, multiple expressions, distinct concepts wi
 - No real user data, no npm install, no benchmark datasets and no app scaffolding. No claim about AI Studio runtime, actual package registry release availability or package compatibility.
 
 Next: execute the bounded [Codex qualification task](../implementation-plans/P0-CODEX-QUALIFICATION.md) in an authorized local environment. Keep blocked gates open.
+
+## Follow-up status — 2026-11-26
+
+The blocked status above records the earlier environment and remains as historical evidence. The follow-up runtime qualification has now run on a separate branch; see [P0 candidate comparison](P0-QUALIFICATION-COMPARISON.md) and [full report](P0-CODEX-QUALIFICATION-REPORT.md). R20 matcher and real-browser IndexedDB/Dexie tests ran successfully within stated limits; R21's published artifact failed to load. Do not treat the earlier block as current for those specific experiments.

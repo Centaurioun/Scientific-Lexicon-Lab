@@ -20,8 +20,10 @@ The original discovery matrix is retained as history. The new selection is a pro
 
 ## P0 independent reference experiments
 - [Executed reference checks and blockers](evaluation/P0-REFERENCE-EXPERIMENTS.md)
+- [P0 candidate comparison](evaluation/P0-QUALIFICATION-COMPARISON.md)
+- [Full P0 runtime qualification report](evaluation/P0-CODEX-QUALIFICATION-REPORT.md)
 - [Domain schema crosswalk](architecture/P0-DOMAIN-CROSSWALK-v0.1.md)
 - [Interim Six-Cycle review](architecture/P0-SIX-CYCLE-REVIEW-v0.1.md)
 - [Local Codex qualification task](implementation-plans/P0-CODEX-QUALIFICATION.md)
 
-These are research artifacts, not application implementation or final approval. Actual upstream dependency and browser storage qualification remains open.
+These are research artifacts, not application implementation or final approval. The bounded runtime spikes are complete; the comparison and report list remaining technical and owner-approval gates.
