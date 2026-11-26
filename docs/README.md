@@ -27,3 +27,9 @@ The original discovery matrix is retained as history. The new selection is a pro
 - [Local Codex qualification task](implementation-plans/P0-CODEX-QUALIFICATION.md)
 
 These are research artifacts, not application implementation or final approval. The bounded runtime spikes are complete; the comparison and report list remaining technical and owner-approval gates.
+
+## Design candidate following P0
+- [Independent evidence review](evaluation/P0-INDEPENDENT-REVIEW.md)
+- [Master Design Baseline v1.0-rc1](architecture/MASTER-DESIGN-BASELINE-v1.0-rc1.md) — owner review required
+- [AI Studio S0/S1 proposal](implementation-plans/AI-STUDIO-S0-S1-PROPOSAL.md)
+No implementation authorization; preserve main and review branch.

@@ -28,3 +28,6 @@ All 43 registry entries now have individual dossiers in references/repositories/
 
 ## P0 reference qualification update
 Independent Node exact matching oracle 12/12, SQLite reference 16/16 in isolated environment. npm registry DNS unavailable and Chromium local navigation denied; actual packages and IndexedDB not tested. Read [reference evidence](../evaluation/P0-REFERENCE-EXPERIMENTS.md), [schema crosswalk](../architecture/P0-DOMAIN-CROSSWALK-v0.1.md), [interim review](../architecture/P0-SIX-CYCLE-REVIEW-v0.1.md). Next execute [local Codex task](../implementation-plans/P0-CODEX-QUALIFICATION.md) on a separate unmerged branch, then reconcile evidence and seek final design approval. No app, real data or external code added.
+
+## Design reconciliation update
+P0 Codex commit 9b07151 reviewed, R20/Wink/Dexie selected as proposed candidates, R21 exact artifact HOLD. Read [review](../evaluation/P0-INDEPENDENT-REVIEW.md), [v1.0-rc1](../architecture/MASTER-DESIGN-BASELINE-v1.0-rc1.md), [S0/S1 proposal](../implementation-plans/AI-STUDIO-S0-S1-PROPOSAL.md). Next owner approval, then approved design and implementation plan, synthetic AI Studio probe. Do not merge or start application without approval. Main remains unchanged; no runtime rerun in design review.
