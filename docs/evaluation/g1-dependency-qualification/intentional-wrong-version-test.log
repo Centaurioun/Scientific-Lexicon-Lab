@@ -1,0 +1,33 @@
+✖ exact direct versions are recorded in the lockfile (3.203875ms)
+✔ excluded R21 package is absent from the complete lock graph (0.175208ms)
+✔ every locked tarball has Subresource Integrity metadata (0.295125ms)
+✔ all direct entry points resolve (1.258583ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 78.52025
+
+✖ failing tests:
+
+test at dependency-gate.test.mjs:30:1
+✖ exact direct versions are recorded in the lockfile (3.203875ms)
+  AssertionError [ERR_ASSERTION]: wink-nlp version mismatch
+
+  '2.4.0' !== '0.0.0'
+
+      at TestContext.<anonymous> (file:///private/tmp/termforge-g1/reproducible-probe/dependency-gate.test.mjs:33:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '2.4.0',
+    expected: '0.0.0',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

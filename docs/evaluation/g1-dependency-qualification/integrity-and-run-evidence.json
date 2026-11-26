@@ -1,0 +1,81 @@
+{
+  "asOf": "2026-11-26",
+  "environment": {
+    "node": "v26.12.1",
+    "npm": "11.20.0",
+    "platform": "darwin",
+    "architecture": "arm64",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "selectedDirectPackages": [
+    {
+      "name": "wink-nlp",
+      "version": "2.4.0",
+      "tarballSha1": "ba21c297a410bc67a36641273f22cd00d7e8d320",
+      "integrity": "sha512-d02inlNJL0LLNTLoYfkxZYGrqnYDSZV4HI4WpeuyIEfpu7UcUqUW1ZYWr+JTFm4ZR6dQdzOW/FtHEQRO+o/zzA==",
+      "archiveRootLicenseFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "wink-eng-lite-web-model",
+      "version": "1.8.1",
+      "tarballSha1": "5f653f6e54917780d258b617630ba2f74130ba25",
+      "integrity": "sha512-M2tSOU/rVNkDj8AS8IoKJaM7apJJjS0cN+hE8CPazfnB4A/ojyc9+7RMPk18UOiIdSyWk7MR6w8z9lWix2l5tA==",
+      "archiveRootLicenseFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "ahocorasick",
+      "version": "1.0.2",
+      "tarballSha1": "9eee93aef9d02bfb476d9b648d9b7a40ef2fd500",
+      "integrity": "sha512-hCOfMzbFx5IDutmWLAt6MZwOUjIfSM9G9FyVxytmE4Rs/5YDPWQrD/+IR1w+FweD9H2oOZEnv36TmkjhNURBVA==",
+      "archiveRootLicenseFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "dexie",
+      "version": "4.4.7",
+      "tarballSha1": "ca00bfaa32530eda40804575825ff064a8d5850f",
+      "integrity": "sha512-wemFiCl3DTCnfzyqepUTX1ugbYbkTrw3aEZOG7YjAOUoEQB5g5PrEywPzk5JpbX/SxqQ9IvjUpxCDIEjoOWEfA==",
+      "archiveRootLicenseFiles": [
+        "LICENSE",
+        "NOTICE"
+      ]
+    }
+  ],
+  "lock": {
+    "lockfileVersion": 3,
+    "packageEntries": 87,
+    "entriesWithResolvedTarballAndIntegrity": 87,
+    "missingIntegrity": [],
+    "packageLockSha256": "86f08dcb65f2d6e9b636ff3e34cb2fde943d778e24023f57d7cd996dcf5543ff",
+    "manifestSha256": "7a57138c065559ea98b262dff070853e5dd18589c9f99519167ac8a53b4eba8e"
+  },
+  "install": {
+    "command": "npm ci --ignore-scripts --no-audit --no-fund --strict-peer-deps --fetch-retries=0",
+    "result": "PASS",
+    "npmLsProblems": [],
+    "npmAudit": {
+      "result": "PASS",
+      "exitCode": 0,
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      }
+    }
+  },
+  "qualification": {
+    "gate": "PASS 4/4",
+    "intentionalWrongVersionTest": "PASS: rejected wink-nlp 0.0.0 with version mismatch",
+    "typescriptReactTypecheck": "PASS",
+    "directEntrypoints": "PASS",
+    "browserEngineLaunch": "NOT TESTED"
+  }
+}

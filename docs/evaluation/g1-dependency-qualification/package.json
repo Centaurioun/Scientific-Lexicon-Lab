@@ -1,0 +1,25 @@
+{
+  "name": "termforge-g1-dependency-probe",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Disposable dependency qualification probe; not application code.",
+  "scripts": {
+    "test:gate": "node --test dependency-gate.test.mjs"
+  },
+  "dependencies": {
+    "ahocorasick": "1.0.2",
+    "dexie": "4.4.7",
+    "wink-eng-lite-web-model": "1.8.1",
+    "wink-nlp": "2.4.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "7.0.2"
+  }
+}
