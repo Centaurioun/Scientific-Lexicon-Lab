@@ -33,3 +33,10 @@ These are research artifacts, not application implementation or final approval. 
 - [Master Design Baseline v1.0-rc1](architecture/MASTER-DESIGN-BASELINE-v1.0-rc1.md) — owner review required
 - [AI Studio S0/S1 proposal](implementation-plans/AI-STUDIO-S0-S1-PROPOSAL.md)
 No implementation authorization; preserve main and review branch.
+
+## Final design approval candidate
+- [Master Design Baseline v1.0-rc2](architecture/MASTER-DESIGN-BASELINE-v1.0-rc2.md) — latest approval candidate; rc1 retained as history.
+- [Approval brief](decisions/MASTER-DESIGN-APPROVAL.md)
+- [Six-cycle final review and builder check](evaluation/MASTER-DESIGN-SIX-CYCLE-REVIEW.md)
+- [Continuous engineering decision workflow](decisions/ENGINEERING-DECISION-WORKFLOW.md)
+Owner approval pending. The older S0/S1 proposal is an outline; rc2 §§12–15 govern scope and gates. Writing Plans follows explicit design approval.

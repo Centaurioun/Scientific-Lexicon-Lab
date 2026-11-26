@@ -21,3 +21,9 @@
 - Use isolated synthetic fixtures for tests; production library starts empty.
 - Preserve concept identity, original expressions, verification provenance, and staged/transactional write boundaries in future designs.
 - Do not scaffold the application while the research and scope-refinement stage is active.
+
+## Continuous decision and implementation method
+- Owner directive: for substantial decisions and new modules, use relevant Superpowers skills and Six-Cycle Iterative Refinement as described in docs/decisions/ENGINEERING-DECISION-WORKFLOW.md. Apply proportionately; do not restart broad research for minor fixes.
+- Distinguish design approval, Writing Plans/implementation scope approval, actual dependency/runtime qualification, real-data readiness and merge approval. Never infer a passed gate from a proposed choice or a synthetic probe.
+- Read docs/decisions/MASTER-DESIGN-APPROVAL.md and the latest Master Design candidate/approved revision before planning. Until explicit owner approval, do not scaffold or install product dependencies. After approval use writing-plans, and stage-specific actual tests and verification. Preserve the original reports and branch history.
+- No automatic merge, real-data upload, private manuscript transmission or project-wide license selection. Document any unavailable skill, reviewer or verification environment; do not fabricate evidence.

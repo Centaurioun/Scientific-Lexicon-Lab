@@ -31,3 +31,6 @@ Independent Node exact matching oracle 12/12, SQLite reference 16/16 in isolated
 
 ## Design reconciliation update
 P0 Codex commit 9b07151 reviewed, R20/Wink/Dexie selected as proposed candidates, R21 exact artifact HOLD. Read [review](../evaluation/P0-INDEPENDENT-REVIEW.md), [v1.0-rc1](../architecture/MASTER-DESIGN-BASELINE-v1.0-rc1.md), [S0/S1 proposal](../implementation-plans/AI-STUDIO-S0-S1-PROPOSAL.md). Next owner approval, then approved design and implementation plan, synthetic AI Studio probe. Do not merge or start application without approval. Main remains unchanged; no runtime rerun in design review.
+
+## Latest authoritative next step — final approval candidate
+Owner requested relevant Superpowers and Six-Cycle refinement for this and future decisions. Read [rc2](../architecture/MASTER-DESIGN-BASELINE-v1.0-rc2.md), [approval brief](../decisions/MASTER-DESIGN-APPROVAL.md), [review](../evaluation/MASTER-DESIGN-SIX-CYCLE-REVIEW.md) and [decision workflow](../decisions/ENGINEERING-DECISION-WORKFLOW.md). rc2 supersedes rc1 for review, not approval. Await explicit owner approval of rc2; record approved v1.0 and invoke Writing Plans next. S0 synthetic compatibility then S1a–c; no real data until G4/S3, no application code now. Earlier next steps above are historical. Keep main and Codex qualification branch unchanged until authorized.
