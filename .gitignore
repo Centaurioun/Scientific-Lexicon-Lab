@@ -1,0 +1,44 @@
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# Python environments and artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.dump
+
+# Private data and unpublished research material
+/private-data/
+/private-datasets/
+/private-terminology/
+/unpublished/
+
+# Dependencies, builds, and caches
+node_modules/
+dist/
+build/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
