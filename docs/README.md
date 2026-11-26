@@ -17,3 +17,11 @@ Original documents are preserved verbatim. Derived indexes are navigation aids, 
 - [Component integration blueprint](architecture/COMPONENT-INTEGRATION-BLUEPRINT-v0.1.md)
 
 The original discovery matrix is retained as history. The new selection is a proposed refinement, not implementation approval.
+
+## P0 independent reference experiments
+- [Executed reference checks and blockers](evaluation/P0-REFERENCE-EXPERIMENTS.md)
+- [Domain schema crosswalk](architecture/P0-DOMAIN-CROSSWALK-v0.1.md)
+- [Interim Six-Cycle review](architecture/P0-SIX-CYCLE-REVIEW-v0.1.md)
+- [Local Codex qualification task](implementation-plans/P0-CODEX-QUALIFICATION.md)
+
+These are research artifacts, not application implementation or final approval. Actual upstream dependency and browser storage qualification remains open.
