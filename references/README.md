@@ -12,3 +12,8 @@
 - [License qualification policy](licenses/QUALIFICATION-POLICY.md)
 
 Discovery-level records only. Evaluate with ADOPT / ADAPT / REFERENCE / BUILD / REJECT / HOLD; record exact revision, paths, license, attribution, dependencies, intended use, modifications, rationale, verification and maintenance risks. No third-party code or data is copied here.
+
+## Updated qualification
+- [All 43 individual qualification dossiers](repositories/dossiers/README.md)
+- [Selection summary](../docs/research/COMPONENT-SELECTION-v0.2.md)
+- [Phrasebank source acquisition](../docs/research/PHRASEBANK-SOURCE-ACQUISITION.md)

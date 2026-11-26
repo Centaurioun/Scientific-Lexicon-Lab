@@ -8,3 +8,12 @@
 - [External references](../references/README.md).
 
 Original documents are preserved verbatim. Derived indexes are navigation aids, not replacement specifications or final approval. Architecture/specifications/implementation-plan directories remain reserved until evidence and decisions are ready.
+
+## Static component qualification (2026-11-26)
+- [Qualification status](research/QUALIFICATION-STATUS.md)
+- [Individual dossiers](../references/repositories/dossiers/README.md)
+- [Component selection v0.2](research/COMPONENT-SELECTION-v0.2.md)
+- [Phrasebank source acquisition](research/PHRASEBANK-SOURCE-ACQUISITION.md)
+- [Component integration blueprint](architecture/COMPONENT-INTEGRATION-BLUEPRINT-v0.1.md)
+
+The original discovery matrix is retained as history. The new selection is a proposed refinement, not implementation approval.
