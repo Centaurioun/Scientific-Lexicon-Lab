@@ -49,3 +49,9 @@ Owner approval pending. The older S0/S1 proposal is an outline; rc2 §§12–15 
 - [Plan review](evaluation/S1-WRITING-PLANS-REVIEW.md)
 - [S0 execution handoff](implementation-plans/AI-STUDIO-S0-EXECUTION-HANDOFF.md)
 Plan execution pending owner review; S0 G1/G2 before S1. Earlier candidates and outline retained as history.
+
+## Implementation execution approval
+- [Owner approval of plans and S1 contracts](decisions/IMPLEMENTATION-PLAN-APPROVAL.md)
+- [G1 partial preflight status](evaluation/S0-G1-PREFLIGHT-STATUS.md)
+- [Current S0 execution handoff](implementation-plans/AI-STUDIO-S0-EXECUTION-HANDOFF.md)
+Design and plans approved; G1 remains blocked in ChatGPT environment. S0 authorized only after G1 pass, no product build or merge.

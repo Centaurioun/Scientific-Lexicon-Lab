@@ -1,5 +1,5 @@
-# S0 execution handoff — pending plan approval
-Read [S0 plan](../superpowers/plans/2026-11-26-s0-ai-studio-compatibility.md) and [approved baseline](../architecture/MASTER-DESIGN-BASELINE-v1.0.md). G1 precedes actual dependency use; do not paste both prompts at once. Prior P0 report does not by itself clear selected-only transitive review.
+# S0 execution handoff — owner approved, G1 pending
+Plan execution approval recorded in [approval](../decisions/IMPLEMENTATION-PLAN-APPROVAL.md). Read [S0 plan](../superpowers/plans/2026-11-26-s0-ai-studio-compatibility.md) and [approved baseline](../architecture/MASTER-DESIGN-BASELINE-v1.0.md). G1 precedes actual dependency use; do not paste both prompts at once. Prior P0 report does not by itself clear selected-only transitive review.
 
 ## 1. Codex — selected dependency preflight
 Use the Scientific-Lexicon-Lab repository at the approved planning branch. Read AGENTS.md, docs/architecture/MASTER-DESIGN-BASELINE-v1.0.md, docs/superpowers/plans/README.md and the S0 plan Task 0.1. Execute only Task 0.1 in an isolated local directory, synthetic data only. Reuse P0 evidence, check exact selected npm artifacts, selected-only dependency graph and integrity, licenses/NOTICE, advisories and scripts; qualify proposed host/test tooling versions. Do not scaffold product, sync or merge. Report G1 PASS/FAIL/BLOCKED/NOT TESTED with lock and evidence, push only qualification documentation/scripts to separate unmerged branch. Stop. 
@@ -9,3 +9,6 @@ Create a new disposable compatibility probe for TermForge, not the product, usin
    
 ## 3. Codex verification after export
 Review exported disposable source, run actual build/typecheck/browser tests where AI Studio could not, verify exported artifacts, G1 lock, no private payload, and record G2 status. Do not promote probe code/database as production. Review G2 with owner before S1. If Next.js/host fails, present minimal React fallback or local-first alternative with rationale, do not silently change architecture.
+
+## Current handoff checkpoint
+G1 partial attempt blocked by registry DNS. See [status and prior evidence](../evaluation/S0-G1-PREFLIGHT-STATUS.md). Use current research/s0-g1-preflight branch as base; run only missing Task 0.1 checks in an isolated local workspace. Preserve the exact four package versions unless an actual blocker requires a documented owner decision. Qualify current compatible Next.js/React/TypeScript and test tooling, selected-only lock and notices/advisories. Record explicit gate status, no unresolved blocking issue hidden behind aggregate PASS. Push evidence on a separate unmerged branch, not main. After actual G1 pass, use section 2 with the verified host/tool versions and lock constraints. Reconcile AI Studio's generated lock to G1 before running packages; if it cannot honor G1, use the approved local qualification/export route. No S1 in S0.

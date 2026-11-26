@@ -25,8 +25,10 @@
 ## Continuous decision and implementation method
 - Owner directive: for substantial decisions and new modules, use relevant Superpowers skills and Six-Cycle Iterative Refinement as described in docs/decisions/ENGINEERING-DECISION-WORKFLOW.md. Apply proportionately; do not restart broad research for minor fixes.
 - Distinguish design approval, Writing Plans/implementation scope approval, actual dependency/runtime qualification, real-data readiness and merge approval. Never infer a passed gate from a proposed choice or a synthetic probe.
-- Read docs/decisions/MASTER-DESIGN-APPROVAL.md and the latest Master Design candidate/approved revision before planning. Design v1.0 is approved; plans require owner review and applicable G1/G2 before scaffolding or installing product dependencies. Use stage-specific actual tests and verification. Preserve the original reports and branch history.
+- Read docs/decisions/MASTER-DESIGN-APPROVAL.md and the latest Master Design candidate/approved revision before planning. Design v1.0 is approved; plans approved; applicable G1/G2 remain required before scaffolding or installing product dependencies. Use stage-specific actual tests and verification. Preserve the original reports and branch history.
 - No automatic merge, real-data upload, private manuscript transmission or project-wide license selection. Document any unavailable skill, reviewer or verification environment; do not fabricate evidence.
 
 ## Approved design and current execution boundary
-- Read docs/architecture/MASTER-DESIGN-BASELINE-v1.0.md and docs/superpowers/plans/README.md. Approval of rc2 recorded at immutable 88fa4acfd2a12ef4daae925c97fdddf8a8d4faae. Plans pending execution approval; S0 selected dependency preflight first, disposable AI Studio probe next, S1 conditional. No merge or private data.
+- Read docs/architecture/MASTER-DESIGN-BASELINE-v1.0.md and docs/superpowers/plans/README.md. Approval of rc2 recorded at immutable 88fa4acfd2a12ef4daae925c97fdddf8a8d4faae. Plans owner-approved at 438da22aedcaa0eb51a8f5b49d249a0dd1d65c3a; G1 selected dependency preflight first, disposable AI Studio probe next, S1 conditional. No merge or private data.
+
+- Current execution record: docs/decisions/IMPLEMENTATION-PLAN-APPROVAL.md and docs/evaluation/S0-G1-PREFLIGHT-STATUS.md. G1 is blocked in ChatGPT environment, not passed; continue missing Task 0.1 locally. No automatic S1 or merge.
