@@ -1,0 +1,24 @@
+# TermForge S0 — starter handoff
+**Status: STARTER SOURCE PREPARED; build, browser tests and AI Studio import NOT TESTED.** No product implementation. G1 package qualification passed on Node 26.12.1/npm 11.20.0 macOS arm64 in [immutable evidence](https://github.com/Centaurioun/Scientific-Lexicon-Lab/tree/dfe1cd127c5a87e8222667cf801b8aa32c41524e/docs/evaluation/g1-dependency-qualification). Root package-lock.json and dependency-gate.test.mjs reuse the exact G1 blobs. Only package metadata description and non-lifecycle scripts changed. No new dependency. Full dev install is required because the qualified manifest lists Next/React as devDependencies. Do not deploy or package this probe. 
+## Execution
+Read this file, S0 plan at https://github.com/Centaurioun/Scientific-Lexicon-Lab/blob/438da22aedcaa0eb51a8f5b49d249a0dd1d65c3a/docs/superpowers/plans/2026-11-26-s0-ai-studio-compatibility.md and approved baseline. The source is on an isolated branch, never sync or merge to research main. Prefer importing a separate disposable repo made from the allowlist below. No personal data, Firebase, runtime Gemini, analytics, external corpus, server-side text processing or API calls. No dependency substitutions, new packages or lifecycle scripts without explicit evidence/approval. Record actual runtime, platform and lock digest, check G1 against actual host if changed. Preserve upstream licenses/NOTICE, review optional sharp/libvips LGPL obligations before any packaging.
+ 
+## Local verification before import
+```sh
+export NEXT_TELEMETRY_DISABLED=1
+node -v
+npm -v
+npm ci --ignore-scripts --strict-peer-deps --no-audit --no-fund
+npm run test:gate
+npm run typecheck
+npm run build
+```
+If build changes tsconfig or lock, inspect diff; do not silently regenerate graph. Install approved Playwright Chromium through the pinned CLI for S0 (record revision). The provided browser tests are intentionally RED specifications: missing actual probe controls; run `npm run test:e2e` and confirm expected failure, not an infrastructure error. This starter was not built in ChatGPT due to npm DNS EAI_AGAIN. No red/green cycle has been observed yet.
+
+## AI Studio tasks 0.2–0.4
+Implement only the disposable probes. Read tests/s0/engine.spec.ts and storage.spec.ts first. Use browser-only modules src/probe/engine.ts, engine.worker.ts, storage.ts; no server processing. The tests define actual expected result JSON and controls: Run engine probe / engine-result; Run storage probe / storage-result; Check saved probe data / reload-result. Render results from actual awaited operations, no hardcoded PASS or mock. Add explicit reset of disposable DBs only. Use Wink public API for exact original token offsets, R20 inclusive end + 1, Unicode letter/mark/number/underscore/plus boundary, preserve raw text, compare real worker result to main-thread result. The fixture in engine.spec.ts includes CD4++ as negative control. If Worker cannot run, report BLOCKED and measured fallback; do not mark test PASS. Check browser requests separately including WebSocket/telemetry paths where possible (current request assertion is limited to literal/encoded fixture).
+Storage: use actual Dexie two-store transaction, row fixtures in test, deliberate injected error and check unchanged both stores. Use a fixed disposable source DB name, separate clean restore DB, strict synthetic backup validation, invalid backup rejection with no changes, explicit observed persistence request and reload read. Denied storage must be visible error; injected denial is not proof of actual browser quota or eviction. No real data. Tests must read actual IndexedDB independently, not just status. Extend tests for restore snapshot, wrong backup no writes, failure paths and network observations as appropriate; do not weaken assertions.
+Run actual commands and record exits, logs, versions, preview origin and persistence. If AI Studio can't run tests, mark NOT TESTED, export ZIP and use local Codex. Test build/typecheck and full browser suite. Export source/manifest/lock/tests; use ZIP or separate disposable repo, never research main. G2 not PASS until evidence reviewed. No S1.
+ 
+## Standalone import allowlist
+Copy only these paths to a new disposable repository (no research docs or private files): package.json, package-lock.json, dependency-gate.test.mjs, .npmrc, .gitignore, tsconfig.json, next.config.ts, playwright.config.ts, src/app/layout.tsx, src/app/globals.css, src/app/page.tsx, tests/s0/engine.spec.ts, tests/s0/storage.spec.ts, S0_IMPORT.md. Use S0_IMPORT.md as standalone README or preserve it and create a short README pointing to it. Do not copy node_modules, .next, .env, credentials, private data, prior qualification logs or entire repository history. No project-wide license assignment. Keep original research branch unchanged; record source commit.

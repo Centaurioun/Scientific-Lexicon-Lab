@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f8fa; color: #19232f; font: 16px/1.6 system-ui, sans-serif; }
+main { max-width: 860px; margin: 64px auto; padding: 28px; }
+section { background: white; border: 1px solid #d6dbe1; border-radius: 12px; padding: 24px; }
+button { font: inherit; padding: 8px 14px; margin: 6px; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+small { color: #49586b; }
